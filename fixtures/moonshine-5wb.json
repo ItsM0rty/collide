@@ -1,0 +1,55 @@
+{
+  "slug": "moonshine-5wb",
+  "name": "Moonshine 37 25 E 5WB",
+  "api": "42317442880000",
+  "docs": [
+    {
+      "id": "w2",
+      "title": "RRC Form W-2",
+      "url": "https://webapps.rrc.texas.gov/CMPL/viewPdfReportFormAction.do?method=cmplW2FormPdf&packetSummaryId=300631",
+      "sha256": "6c976a1e34d5a4ebf9215c8901ce58c22ed186a6f8c2cde553820406d97d0f6a",
+      "pages": {
+        "1": [
+          "API 42-317-44288",
+          "Well No.: 5WB",
+          "Total depth TVD 9246 Total depth MD 22144",
+          "Elevation 2760 GL"
+        ],
+        "2": [
+          "Casing Hole Setting Multi - Multi - Cement Cement Slurry Top of",
+          "Size Size Depth Stage Tool Stage Shoe Class Amoun Volume Cement",
+          "3 Conventional Production 5 1/2 7 7/8 22129 C 1945 3875.0 1200",
+          "PRODUCING/INJECTION/DISPOSAL INTERVAL",
+          "Open hole? From (ft.) To (ft.)"
+        ],
+        "3": [
+          "1 Fracture SEE FRACFOCUS 9517 22084"
+        ],
+        "4": [
+          "take points: 9517-22084"
+        ]
+      }
+    },
+    {
+      "id": "fracfocus",
+      "title": "FracFocus CSV download",
+      "url": "https://fracfocus.org/data-download",
+      "record": "6de19c9f-ea53-4639-b29b-255efae0a16f",
+      "pages": {
+        "DisclosureList": [
+          "APINumber: 42317442880000",
+          "TVD: 9242",
+          "TotalBaseWaterVolume: 639528.26"
+        ],
+        "FracFocusRegistry": [
+          "CASNumber: 14808-60-7 MassIngredient: 25702382"
+        ],
+        "readme": [
+          "TVD - The vertical distance from a point in the well (usually the current or final depth) to a point at the surface, usually the elevation of the rotary kelly bushing.",
+          "TotalBaseWaterVolume - The total volume of water used as a carrier fluid for the hydraulic fracturing job (in gallons).",
+          "MassIngredient - Mass in pounds of the ingredient used on Job."
+        ]
+      }
+    }
+  ]
+}

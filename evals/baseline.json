@@ -1,0 +1,85 @@
+{
+  "suite": "Public well filing checks",
+  "target": "recorded",
+  "passed": true,
+  "score": 1.0,
+  "passed_cases": 5,
+  "flaky_cases": 0,
+  "cases": [
+    {
+      "name": "dark-helmet-a-1dn",
+      "passed": true,
+      "flaky": false,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "checks": [
+        {
+          "kind": "exact",
+          "passed": true,
+          "score": 1.0,
+          "detail": "expected \"{\\\"findings\\\": [\\\"tvd_disagreement\\\"], \\\"passed\\\": [\\\"volume\\\"], \\\"not_run\\\": []}\""
+        }
+      ]
+    },
+    {
+      "name": "dark-helmet-b-2dn",
+      "passed": true,
+      "flaky": false,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "checks": [
+        {
+          "kind": "exact",
+          "passed": true,
+          "score": 1.0,
+          "detail": "expected \"{\\\"findings\\\": [\\\"tvd_disagreement\\\"], \\\"passed\\\": [\\\"volume\\\"], \\\"not_run\\\": []}\""
+        }
+      ]
+    },
+    {
+      "name": "dark-helmet-c-3dn",
+      "passed": true,
+      "flaky": false,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "checks": [
+        {
+          "kind": "exact",
+          "passed": true,
+          "score": 1.0,
+          "detail": "expected \"{\\\"findings\\\": [\\\"tvd_disagreement\\\"], \\\"passed\\\": [\\\"volume\\\"], \\\"not_run\\\": []}\""
+        }
+      ]
+    },
+    {
+      "name": "moonshine-5wb",
+      "passed": true,
+      "flaky": false,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "checks": [
+        {
+          "kind": "exact",
+          "passed": true,
+          "score": 1.0,
+          "detail": "expected \"{\\\"findings\\\": [\\\"possible_barrels_as_gallons\\\"], \\\"passed\\\": [\\\"depth\\\"], \\\"not_run\\\": []}\""
+        }
+      ]
+    },
+    {
+      "name": "silvertip-63h",
+      "passed": true,
+      "flaky": false,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "checks": [
+        {
+          "kind": "exact",
+          "passed": true,
+          "score": 1.0,
+          "detail": "expected \"{\\\"findings\\\": [], \\\"passed\\\": [\\\"depth\\\", \\\"volume\\\", \\\"casing\\\"], \\\"not_run\\\": []}\""
+        }
+      ]
+    }
+  ]
+}

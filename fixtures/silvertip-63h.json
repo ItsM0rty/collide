@@ -1,0 +1,71 @@
+{
+  "slug": "silvertip-63h",
+  "name": "Silvertip 76-9 Unit F 63H",
+  "api": "42301373150000",
+  "docs": [
+    {
+      "id": "w2",
+      "title": "RRC Form W-2",
+      "url": "https://webapps.rrc.texas.gov/CMPL/viewPdfReportFormAction.do?method=cmplW2FormPdf&packetSummaryId=353588",
+      "sha256": "dcccfe358b37c821624da8202786b86e94f05138db416527f0531cee55fb3706",
+      "pages": {
+        "1": [
+          "API 42-301-37315",
+          "Well No.: 63H",
+          "Total depth TVD 10983 Total depth MD 22300",
+          "Elevation 3175 GL"
+        ],
+        "2": [
+          "Casing Hole Setting Multi - Multi - Cement Cement Slurry Top of",
+          "Size Size Depth Stage Tool Stage Shoe Class Amoun Volume Cement",
+          "3 Conventional Production 5 1/2 6 3/4 22280 C 635 1143.0 10188",
+          "PRODUCING/INJECTION/DISPOSAL INTERVAL",
+          "Open hole? From (ft.) To (ft.)"
+        ],
+        "3": [
+          "1 Fracture PLEASE SEE FRAC FOCUS 11453 22145"
+        ],
+        "4": [
+          "take points: 11453-22145"
+        ]
+      }
+    },
+    {
+      "id": "w15",
+      "title": "RRC Form W-15",
+      "url": "https://webapps.rrc.state.tx.us/dpimages/r/9352295",
+      "sha256": "d6b32605330fce6c58c92fee7c52761e7710924ce9ba3652595708f7e8d307a1",
+      "pages": {
+        "1": [
+          "API No.: 301-37315",
+          "Size of casing in O.D. (in.): 5-1/2\"",
+          "Casing weight (lbs/ft) and grade: 20# P-110",
+          "Setting depth shoe (ft.):",
+          "surface casing, explain in Remarks. 22280'",
+          "Cementing date: 10/03/25"
+        ]
+      }
+    },
+    {
+      "id": "fracfocus",
+      "title": "FracFocus CSV download",
+      "url": "https://fracfocus.org/data-download",
+      "record": "487afaff-0b85-4370-96bd-aa690f13b8ec",
+      "pages": {
+        "DisclosureList": [
+          "APINumber: 42301373150000",
+          "TVD: 10984",
+          "TotalBaseWaterVolume: 18454452"
+        ],
+        "FracFocusRegistry": [
+          "CASNumber: 14808-60-7 MassIngredient: 26065520"
+        ],
+        "readme": [
+          "TVD - The vertical distance from a point in the well (usually the current or final depth) to a point at the surface, usually the elevation of the rotary kelly bushing.",
+          "TotalBaseWaterVolume - The total volume of water used as a carrier fluid for the hydraulic fracturing job (in gallons).",
+          "MassIngredient - Mass in pounds of the ingredient used on Job."
+        ]
+      }
+    }
+  ]
+}

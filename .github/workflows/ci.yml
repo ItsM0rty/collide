@@ -1,0 +1,31 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover -s tests
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install Evalgate
+        run: cargo install --locked --git https://github.com/ItsM0rty/evalgate --rev 324fdf362f9a239ad6aa2eddfa099ada021b4e00 evalgate-cli
+      - name: Replay recorded answers
+        run: python -m wellcheck replay
+      - name: Gate on known findings
+        run: evalgate run evals/suite.yaml --format table
+      - name: Compare with baseline
+        if: always()
+        run: |
+          evalgate run evals/suite.yaml --format json --output current.json || true
+          evalgate compare evals/baseline.json current.json --format markdown | tee -a "$GITHUB_STEP_SUMMARY"

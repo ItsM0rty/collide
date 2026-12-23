@@ -1,0 +1,68 @@
+{
+  "slug": "dark-helmet-b-2dn",
+  "name": "Dark Helmet B 2DN",
+  "api": "42115340220000",
+  "docs": [
+    {
+      "id": "w2",
+      "title": "RRC Form W-2",
+      "url": "https://webapps.rrc.texas.gov/CMPL/viewPdfReportFormAction.do?method=cmplW2FormPdf&packetSummaryId=356309",
+      "sha256": "9db17c4fed08cf7f88665efcc572a089cf93a87da579de0d3390d00cb39f42d8",
+      "pages": {
+        "1": [
+          "API 42-115-34022",
+          "Well No.: 2DN",
+          "Total depth TVD 8225 Total depth MD 21460",
+          "Elevation 2843 GL"
+        ],
+        "2": [
+          "Casing Hole Setting Multi - Multi - Cement Cement Slurry Top of",
+          "Size Size Depth Stage Tool Stage Shoe Class Amoun Volume Cement",
+          "PRODUCING/INJECTION/DISPOSAL INTERVAL",
+          "Open hole? From (ft.) To (ft.)"
+        ],
+        "4": [
+          "take points: 8486-21410"
+        ]
+      }
+    },
+    {
+      "id": "survey",
+      "title": "RRC directional survey (MWD)",
+      "url": "https://webapps.rrc.state.tx.us/dpimages/r/8938198",
+      "sha256": "83873c4ca119b432b0e4b3fd58e3b102bcce69e9409a4076b7a551d032bdb4a4",
+      "pages": {
+        "1": [
+          "API: 42-115-34022",
+          "Depth Ref: Rotary Table",
+          "RKB Height: 26",
+          "Survey MD Inc Azimuth TVD"
+        ],
+        "4": [
+          "224 21460.00 88.14 166.35 8225.57"
+        ]
+      }
+    },
+    {
+      "id": "fracfocus",
+      "title": "FracFocus CSV download",
+      "url": "https://fracfocus.org/data-download",
+      "record": "b3e8570f-4edb-47f9-8a39-6859cdb930ee",
+      "pages": {
+        "DisclosureList": [
+          "APINumber: 42115340220000",
+          "TVD: 9213",
+          "TotalBaseWaterVolume: 30097788"
+        ],
+        "FracFocusRegistry": [
+          "CASNumber: 14808-60-7 MassIngredient: 31153535"
+        ],
+        "readme": [
+          "TVD - The vertical distance from a point in the well (usually the current or final depth) to a point at the surface, usually the elevation of the rotary kelly bushing.",
+          "TotalBaseWaterVolume - The total volume of water used as a carrier fluid for the hydraulic fracturing job (in gallons).",
+          "MassIngredient - Mass in pounds of the ingredient used on Job."
+        ]
+      }
+    }
+  ]
+}

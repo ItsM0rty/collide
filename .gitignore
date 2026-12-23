@@ -1,0 +1,5 @@
+__pycache__/
+.evalgate/
+evals/replay.jsonl
+current.json
+report.html

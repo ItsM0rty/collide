@@ -1,0 +1,26 @@
+suite:
+  name: Public well filing checks
+  pass_threshold: 1
+targets:
+  - name: recorded
+    type: replay
+    file: replay.jsonl
+cases:
+  - name: dark-helmet-a-1dn
+    prompt: TVD differs between the W-2, the survey and FracFocus
+    checks: &tvd
+      - { kind: exact, value: '{"findings": ["tvd_disagreement"], "passed": ["volume"], "not_run": []}' }
+  - name: dark-helmet-b-2dn
+    prompt: TVD differs between the W-2, the survey and FracFocus
+    checks: *tvd
+  - name: dark-helmet-c-3dn
+    prompt: TVD differs between the W-2, the survey and FracFocus
+    checks: *tvd
+  - name: moonshine-5wb
+    prompt: Water volume fits barrels better than gallons
+    checks:
+      - { kind: exact, value: '{"findings": ["possible_barrels_as_gallons"], "passed": ["depth"], "not_run": []}' }
+  - name: silvertip-63h
+    prompt: Clean control, every check must run and stay quiet
+    checks:
+      - { kind: exact, value: '{"findings": [], "passed": ["depth", "volume", "casing"], "not_run": []}' }
