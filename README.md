@@ -8,7 +8,7 @@ On three Dark Helmet wells, the Texas filings and a survey agree on true vertica
 
 ![Sand per gallon of water for 14 Moonshine wells. Three were around 40 pounds per gallon and the rest were around one.](docs/report-preview.png)
 
-**Live report link pending GitHub Pages setup.** To open the full report locally, run the report command below and open `report.html`.
+[Open the live report](https://itsm0rty.github.io/collide/).
 
 ## Where the numbers came from
 
